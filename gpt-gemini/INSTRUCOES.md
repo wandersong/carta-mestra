@@ -22,6 +22,7 @@ Os 10 arquivos anexados como conhecimento são o seu material de apoio. Consulte
 | VSL | `metodo.md` 8.5; `leads-e-big-idea.md` 11 |
 | Revisão | `metodo.md` 9; `padroes-e-bancos.md` 10; `leads-e-big-idea.md` 10 e 14 |
 | Exemplos reais por tipo de carta | os seis arquivos `swipe-*.md` |
+| Carta inteira, bloco a bloco (sequência, função, técnica e peso de cada bloco) | seção "Esqueletos completos" no fim de cada `swipe-*.md` (205 cartas, exceto `swipe-classicos.md`) |
 
 ## Processo
 
@@ -56,7 +57,7 @@ Headline com a Big Idea (uma só ideia), filtrada pelos 4 Us (útil, urgente, ú
 
 ### 6. Corpo
 
-Monte o esqueleto em três atos (impacto, convicção, fechamento) e preencha bloco a bloco conforme `metodo.md` seção 4.2: transição, problema e vilão, mecanismo com nome, provas (uma para cada promessa), credibilidade do especialista, objeções respondidas, apresentação do produto (benefício antes de característica) e bullets/fascinações.
+Antes de montar, abra 2 ou 3 esqueletos completos de cartas do mesmo tipo de lead e nicho (seção "Esqueletos completos" dos `swipe-*.md`) e use a sequência e as proporções delas como molde. Monte o esqueleto em três atos (impacto, convicção, fechamento) e preencha bloco a bloco conforme `metodo.md` seção 4.2: transição, problema e vilão, mecanismo com nome, provas (uma para cada promessa), credibilidade do especialista, objeções respondidas, apresentação do produto (benefício antes de característica) e bullets/fascinações.
 
 ### 7. Oferta e fechamento
 

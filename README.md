@@ -62,6 +62,8 @@ A skill segue um processo em 8 etapas: briefing, pesquisa, Big Idea e one-pager,
 
 Cada peça foi lida inteira (as digitalizadas, página por página como imagem) e analisada bloco a bloco: headline, lead, Big Idea, mecanismo, prova, oferta, garantia, fechamento e P.S.
 
+De 205 cartas, os arquivos `swipe-*.md` trazem também o **esqueleto completo**: a sequência inteira de blocos, do título ao último P.S., com a função, a técnica e o peso de cada um, mais como modelar a carta para outro produto.
+
 | Referência | O que tem |
 |---|---|
 | `metodo.md` | O método completo: pesquisa, Big Idea, os 6 tipos de lead, consciência e sofisticação, estrutura bloco a bloco, revisão |

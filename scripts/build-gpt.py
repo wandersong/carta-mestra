@@ -8,6 +8,8 @@ body = re.sub(r'^---.*?---\n', '', t, flags=re.S)
 # a tabela de arquivos repete o que o mapa rápido já diz: sai na versão GPT/Gem
 body = re.sub(r'\| Arquivo \| Quando abrir \|.*?\n\n', '', body, flags=re.S)
 body = re.sub(r'O material de apoio está em `references/`\.[^\n]*', 'Os 10 arquivos anexados como conhecimento são o seu material de apoio. Consulte o arquivo indicado em cada etapa antes de escrever; não escreva de memória o que está documentado ali.', body)
+# cartas completas só existem na instalação local do Claude
+body = re.sub(r'## Cartas completas.*?\n\n(?=## )', '', body, flags=re.S)
 body = body.replace('references/', '').strip() + '\n'
 assert len(body) <= 8000, f'INSTRUCOES.md com {len(body)} caracteres (limite 8000)'
 (out / 'INSTRUCOES.md').write_text(body, encoding='utf-8', newline='\n')

@@ -2,7 +2,7 @@
 name: carta-mestra
 description: "Escreve, estrutura e critica cartas de venda e copy de resposta direta (sales letter, página de vendas longa, VSL, advertorial, magalog, e-mail de venda, anúncio, upsell e back-end), treinada em centenas de cartas campeãs analisadas bloco a bloco. Use sempre que o usuário pedir carta de vendas, página de vendas, copy de oferta, headline, lead, Big Idea, bullets/fascinações, mecanismo único, garantia, fechamento, P.S., sequência de e-mails de lançamento ou roteiro de vídeo de vendas, ou pedir para revisar ou diagnosticar uma copy que não converte, mesmo sem dizer 'copy'."
 metadata:
-  version: 1.0.0
+  version: 1.1.0
 ---
 
 # carta-mestra: cartas de venda de resposta direta
@@ -42,6 +42,7 @@ O material de apoio está em `references/`. Leia o arquivo indicado em cada etap
 | VSL | `metodo.md` 8.5; `leads-e-big-idea.md` 11 |
 | Revisão | `metodo.md` 9; `padroes-e-bancos.md` 10; `leads-e-big-idea.md` 10 e 14 |
 | Exemplos reais por tipo de carta | os seis arquivos `swipe-*.md` |
+| Carta inteira, bloco a bloco (sequência, função, técnica e peso de cada bloco) | seção "Esqueletos completos" no fim de cada `swipe-*.md` (205 cartas, exceto `swipe-classicos.md`) |
 
 ## Cartas completas (opcional, instalação privada)
 
@@ -80,7 +81,7 @@ Headline com a Big Idea (uma só ideia), filtrada pelos 4 Us (útil, urgente, ú
 
 ### 6. Corpo
 
-Monte o esqueleto em três atos (impacto, convicção, fechamento) e preencha bloco a bloco conforme `metodo.md` seção 4.2: transição, problema e vilão, mecanismo com nome, provas (uma para cada promessa), credibilidade do especialista, objeções respondidas, apresentação do produto (benefício antes de característica) e bullets/fascinações.
+Antes de montar, abra 2 ou 3 esqueletos completos de cartas do mesmo tipo de lead e nicho (seção "Esqueletos completos" dos `swipe-*.md`) e use a sequência e as proporções delas como molde. Monte o esqueleto em três atos (impacto, convicção, fechamento) e preencha bloco a bloco conforme `metodo.md` seção 4.2: transição, problema e vilão, mecanismo com nome, provas (uma para cada promessa), credibilidade do especialista, objeções respondidas, apresentação do produto (benefício antes de característica) e bullets/fascinações.
 
 ### 7. Oferta e fechamento
 
