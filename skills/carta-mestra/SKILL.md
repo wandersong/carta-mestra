@@ -43,6 +43,10 @@ O material de apoio está em `references/`. Leia o arquivo indicado em cada etap
 | Revisão | `metodo.md` 9; `padroes-e-bancos.md` 10; `leads-e-big-idea.md` 10 e 14 |
 | Exemplos reais por tipo de carta | os seis arquivos `swipe-*.md` |
 
+## Cartas completas (opcional, instalação privada)
+
+Se existir a pasta `cartas-completas/` ao lado deste arquivo, ela traz as cartas inteiras transcritas, com um `INDICE.md` por categoria. Ao modelar uma carta, escrever um lead de um tipo específico ou quando o usuário pedir "no estilo da carta X", abra o esqueleto correspondente no arquivo `swipe-*.md` e depois a carta completa, para ver ritmo, transições e tamanho reais de cada bloco. Use a carta como referência de estrutura e técnica; o texto entregue é sempre novo. Se a pasta não existir, os esqueletos completos nos arquivos `swipe-*.md` bastam.
+
 ## Processo
 
 Siga as etapas na ordem. Em pedidos pequenos (só uma headline, só um P.S.) pule para a etapa que interessa, mas faça as perguntas mínimas da etapa 1.
