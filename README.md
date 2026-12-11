@@ -75,7 +75,6 @@ Cada peça foi lida inteira (as digitalizadas, página por página como imagem) 
 | `swipe-saude-e-assinaturas.md` | 27 cartas de saúde e assinaturas, algumas brasileiras |
 | `swipe-classicos.md` | 71 anúncios, cartas e newsletters clássicas dos Estados Unidos |
 
-As referências guardam análises e trechos curtos, nunca cartas inteiras. A skill usa as cartas pela estrutura e pela técnica e escreve texto novo.
 
 ## Licença
 
