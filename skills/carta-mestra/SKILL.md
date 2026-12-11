@@ -24,6 +24,25 @@ O material de apoio está em `references/`. Leia o arquivo indicado em cada etap
 | `references/swipe-saude-e-assinaturas.md` | Cartas de saúde, suplementos e da publicadora financeira brasileira |
 | `references/swipe-classicos.md` | Clássicos em domínio de estudo: anúncios e cartas históricas, com banco de headlines |
 
+## Mapa rápido: onde está cada peça
+
+| Peça | Onde consultar |
+|---|---|
+| Big Idea e one-pager | `metodo.md` 2; `leads-e-big-idea.md` 2, 3 e 8 |
+| Tipo de lead | `metodo.md` 3; `leads-e-big-idea.md` 1 e 7; `padroes-e-bancos.md` 2 |
+| Headline e dek | `padroes-e-bancos.md` 1; `metodo.md` 5; `segredos-de-copy.md` 3 |
+| Mecanismo único | `padroes-e-bancos.md` 3; `metodo.md` 6.1 |
+| Bullets | `padroes-e-bancos.md` 4; `segredos-de-copy.md` 6; `metodo.md` 6.5 |
+| Prova e credibilidade | `padroes-e-bancos.md` 5; `metodo.md` 6.2 a 6.4; `segredos-de-copy.md` 11 |
+| Oferta, preço e bônus | `padroes-e-bancos.md` 6; `metodo.md` 7.2 a 7.4 |
+| Garantia | `padroes-e-bancos.md` 7; `metodo.md` 7.6 |
+| Urgência | `padroes-e-bancos.md` 8; `metodo.md` 7.5 |
+| Fechamento e P.S. | `padroes-e-bancos.md` 9; `metodo.md` 7.7 e 7.8 |
+| E-mails e lançamento | `metodo.md` 8.2 e 8.3; `segredos-de-copy.md` 15; `leads-e-big-idea.md` 9 |
+| VSL | `metodo.md` 8.5; `leads-e-big-idea.md` 11 |
+| Revisão | `metodo.md` 9; `padroes-e-bancos.md` 10; `leads-e-big-idea.md` 10 e 14 |
+| Exemplos reais por tipo de carta | os seis arquivos `swipe-*.md` |
+
 ## Processo
 
 Siga as etapas na ordem. Em pedidos pequenos (só uma headline, só um P.S.) pule para a etapa que interessa, mas faça as perguntas mínimas da etapa 1.

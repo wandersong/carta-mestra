@@ -6,6 +6,12 @@
 <title>carta-mestra: a skill gratuita que escreve cartas de venda</title>
 <meta name="description" content="Skill gratuita para Claude, ChatGPT e Gemini, treinada em 294 cartas de venda de resposta direta analisadas bloco a bloco.">
 <meta property="og:title" content="carta-mestra: a carta que vende já foi escrita">
+<meta name="theme-color" content="#ece3cf">
+<link rel="canonical" href="https://carta-mestra.pages.dev/">
+<meta property="og:url" content="https://carta-mestra.pages.dev/">
+<meta property="og:type" content="website">
+<meta property="og:image" content="https://carta-mestra.pages.dev/og.png">
+<meta name="twitter:card" content="summary_large_image">
 <meta property="og:description" content="Skill gratuita treinada em 294 cartas de venda campeãs. Funciona no Claude, no ChatGPT e no Gemini.">
 <link rel="preconnect" href="https://fonts.googleapis.com">
 <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
@@ -30,9 +36,9 @@
 <section class="hero container" aria-labelledby="h-hero">
   <div class="hero__head">
     <h1 id="h-hero" class="fitblock" data-max="150">
-      <span class="fit">A carta</span>
-      <span class="fit">que vende</span>
-      <span class="fit">já foi escrita</span>
+      <span class="fit" style="font-size: min(61.4cqi, 150px)">A carta</span>
+      <span class="fit" style="font-size: min(48.1cqi, 150px)">que vende</span>
+      <span class="fit" style="font-size: min(32.9cqi, 150px)">já foi escrita</span>
     </h1>
     <p class="lead">Uma skill gratuita treinada em 294 cartas de venda campeãs.</p>
     <div class="actions">
@@ -93,19 +99,35 @@
     </div>
     <div role="tabpanel" id="p1" aria-labelledby="t1" class="panel">
       <p class="panel__ask">“Escreva a carta de vendas do meu curso de confeitaria.”</p>
-      <p class="panel__gets">Briefing, Big Idea, lead e a carta inteira, do título ao P.S.</p>
+      <dl class="panel__out">
+        <div><dt>Big Idea</dt><dd>O bolo que vende não é o mais bonito. É o que chega inteiro.</dd></div>
+        <div><dt>Lead</dt><dd>Segredo, para quem já tentou e viu o bolo rachar na entrega.</dd></div>
+        <div><dt>Headline</dt><dd>A massa que aguenta três andares e duas horas de estrada</dd></div>
+      </dl>
     </div>
     <div role="tabpanel" id="p2" aria-labelledby="t2" class="panel" hidden>
-      <p class="panel__ask">“Me dê 20 headlines para esse e-book.”</p>
-      <p class="panel__gets">Vinte títulos por fórmula, os três mais fortes marcados.</p>
+      <p class="panel__ask">“Me dê headlines para meu e-book de finanças.”</p>
+      <dl class="panel__out">
+        <div><dt>Segredo</dt><dd>A conta que o seu banco nunca vai te mostrar</dd></div>
+        <div><dt>Número</dt><dd>R$ 37 por semana: o caminho mais chato e mais certo para a primeira reserva</dd></div>
+        <div><dt>Pergunta</dt><dd>Por que quem ganha mais fecha o mês no vermelho?</dd></div>
+      </dl>
     </div>
     <div role="tabpanel" id="p3" aria-labelledby="t3" class="panel" hidden>
       <p class="panel__ask">“Por que essa página não converte?”</p>
-      <p class="panel__gets">Onde o leitor desiste e a reescrita do trecho.</p>
+      <dl class="panel__out">
+        <div><dt>Antes</dt><dd class="panel__weak">Transforme sua vida com nosso método exclusivo</dd></div>
+        <div><dt>Diagnóstico</dt><dd>Promessa vaga, nenhum número, nenhuma cena.</dd></div>
+        <div><dt>Depois</dt><dd>Seis semanas, quinze minutos por dia, e a primeira venda antes do fim do mês</dd></div>
+      </dl>
     </div>
     <div role="tabpanel" id="p4" aria-labelledby="t4" class="panel" hidden>
-      <p class="panel__ask">“Transforme em roteiro de VSL e cinco e-mails.”</p>
-      <p class="panel__gets">Roteiro em blocos de fala e e-mails com um gancho cada.</p>
+      <p class="panel__ask">“Transforme em roteiro de VSL e e-mails.”</p>
+      <dl class="panel__out">
+        <div><dt>VSL, 0:00</dt><dd>Se você está vendo isto, chegou antes do anúncio sair do ar.</dd></div>
+        <div><dt>E-mail 1</dt><dd>Assunto: a pergunta que ninguém fez na reunião</dd></div>
+        <div><dt>E-mail 5</dt><dd>Assunto: fecha à meia-noite (e eu explico por quê)</dd></div>
+      </dl>
     </div>
   </div>
 </section>
@@ -132,17 +154,17 @@
   <h2 id="h-instalar" class="rule-bar">Funciona onde você já escreve</h2>
   <div class="bill">
     <div class="bill__col">
-      <p class="bill__name fitblock" data-max="150"><span class="fit">Claude</span></p>
+      <p class="bill__name fitblock" data-max="150"><span class="fit" style="font-size: min(68.3cqi, 150px)">Claude</span></p>
       <p class="bill__how">Um comando instala no Claude Code e nos outros agentes.</p>
       <div class="cmd"><code>npx skills add wandersong/carta-mestra</code><button class="cmd__copy" type="button" data-copy="npx skills add wandersong/carta-mestra">Copiar</button></div>
     </div>
     <div class="bill__col">
-      <p class="bill__name fitblock" data-max="150"><span class="fit">ChatGPT</span></p>
+      <p class="bill__name fitblock" data-max="150"><span class="fit" style="font-size: min(56.2cqi, 150px)">ChatGPT</span></p>
       <p class="bill__how">Um comando baixa o pacote. Crie um GPT, cole o INSTRUCOES.md e anexe a pasta conhecimento.</p>
       <div class="cmd"><code>npx degit wandersong/carta-mestra/gpt-gemini carta-mestra</code><button class="cmd__copy" type="button" data-copy="npx degit wandersong/carta-mestra/gpt-gemini carta-mestra">Copiar</button></div>
     </div>
     <div class="bill__col">
-      <p class="bill__name fitblock" data-max="150"><span class="fit">Gemini</span></p>
+      <p class="bill__name fitblock" data-max="150"><span class="fit" style="font-size: min(71.3cqi, 150px)">Gemini</span></p>
       <p class="bill__how">O mesmo pacote. Crie um Gem, cole as instruções e envie os dez arquivos.</p>
       <div class="cmd"><code>npx degit wandersong/carta-mestra/gpt-gemini carta-mestra</code><button class="cmd__copy" type="button" data-copy="npx degit wandersong/carta-mestra/gpt-gemini carta-mestra">Copiar</button></div>
     </div>
@@ -151,7 +173,7 @@
 
 <section class="offer grained" aria-labelledby="h-offer">
   <div class="container offer__inner">
-    <h2 id="h-offer" class="offer__price fitblock"><span class="fit">Grátis</span></h2>
+    <h2 id="h-offer" class="offer__price fitblock"><span class="fit" style="font-size: 70.5cqi">Grátis</span></h2>
     <div class="offer__body">
       <p class="offer__terms">Sem cadastro, sem e-mail, sem upsell. Código aberto sob licença MIT.</p>
       <a class="btn" href="https://github.com/wandersong/carta-mestra">Pegar a carta-mestra</a>
